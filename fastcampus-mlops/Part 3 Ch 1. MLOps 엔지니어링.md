@@ -15,7 +15,8 @@ ML의 모델 배포의 생애 주기 동안 많은 프로세스가 돌아가는�
 하지만 MLOps의 문제라 하면은 이 모든 과정들에 대한 지식이 필요하기 때문에 알아야 하는 도메인 지식이 상당히 넓다. 단순히 넓을 뿐만 아니라 깊이가 필요하다. 즉, 신입이 별로 못 들어오고 백엔드 엔지니어나 ML 엔지니어 등이 있다가 MLOps 엔지니어로 트랜지션하는 경우가 잦다. -> 아 예?
 
 ## MLOps 측면에서 머신러닝 코드는 일부분에 불과
-![[images/Pasted image 20261109161525.png]]
+<img width="1318" height="546" alt="image" src="https://github.com/user-attachments/assets/ad91626f-5bf4-496d-b48c-f0d2ab45dbf5" />
+
 사실 머신러닝 코드는 정말 일부분이고, 데이터 부분, 피쳐 부분, 자원 관리, 파이프라인 관리, 분석 도구, 서비스 인프라, 모니터링, 설정 및 구성... 너무나 많은 게 존재한다.
 
 왜냐면 ML 리서쳐만 생각해도 모델 아키텍쳐만 (물론 중요하지만) 다루는 게 아니라 전반적인 것들, 특히 뭐 데이터에 노이즈가 있어서 그걸 까보고 있다든가, 아니면 데이터 취득하는 과정을 어떻게 해야 할지 같은 것에 더 포인트가 있는 게 잦다. 
@@ -60,7 +61,8 @@ ML의 모델 배포의 생애 주기 동안 많은 프로세스가 돌아가는�
 	alert걸어두고 이제 계속해서 추적한다 
 
 ## MLOps 수준
-![[images/Pasted image 20261109161543.png]]
+<img width="1056" height="392" alt="image" src="https://github.com/user-attachments/assets/a5b15017-57f1-4ebf-85c3-f1e391a306bd" />
+
 구글에서 공개한 수동 프로세스 
 
 수준 0: 수동 프로세스
@@ -69,7 +71,7 @@ ML의 모델 배포의 생애 주기 동안 많은 프로세스가 돌아가는�
 - 간헐적인 출시
 - 성능 모니터링 부족
 
-![[images/Pasted image 20261109161734.png]]
+<img width="1056" height="732" alt="image" src="https://github.com/user-attachments/assets/dbd5a14e-5448-4104-8802-0c432c1c6531" />
 
 이게 구글에서 공유한 1단계
 프로덕션 레벨에 수많은 파이프라인이 생겼다 
@@ -81,7 +83,8 @@ ML의 모델 배포의 생애 주기 동안 많은 프로세스가 돌아가는�
 - 지속적인 모델 배포
 - 성능 모니터링 기반 트리거
 
-![[images/Pasted image 20261109162104.png]]
+<img width="1056" height="670" alt="image" src="https://github.com/user-attachments/assets/81ff84f5-a874-4b18-a902-d50b48fea61f" />
+
 2단계
 CICD를 통해서 자동으로 프로덕션에 제공해야 한다
 
@@ -112,7 +115,8 @@ CICD를 통해서 자동으로 프로덕션에 제공해야 한다
 ${}3 \in 2 \in 1{}$ 느낌? 근데 2번 3번을 알고 있음과 동시에 1번에 집중을 해야 하는... 
 
 # 02. MLOps 생태계의 도구 및 서비스 개요
-![[images/Pasted image 20261109163011.png]]
+<img width="1155" height="641" alt="image" src="https://github.com/user-attachments/assets/7c42e5a1-5533-45ea-a3c8-1106099c0ccf" />
+
 
 와 머야 이게
 
@@ -395,7 +399,7 @@ MLOps Engineer은 좀 더 시스템 입장으로 받아들이게 된다고
 
 # 6. 데이터 시스템
 ## 데이터 파이프라인
-![[images/Pasted image 20261109202533.png]]
+<img width="1547" height="603" alt="image" src="https://github.com/user-attachments/assets/31daab96-08c6-4ce7-9b71-63ebdd51d0c6" />
 
 아 이건 텍스트로 못 하겠다
 
@@ -406,7 +410,8 @@ B 로깅 파이프라인은 1 애플리케이션이 돌아갈 때 이걸 메시�
 
 A, 데이터베이스에 그냥 있는 이런 데이터들을 데이터 웨어하우스에 넣어서 뭐 처리를 할 수도 있고. 근데 이 데이터베이스에 있는 내용이 계속 수정되는 자료인데 이러한 변동 사항을 추적하고 반영하기 위해서 CDC를 이용한다는듯? 이런 걸 해주는 도구들이 있다는듯? MySQL 쪽이나... 저 기술을 통한 실시간 싱크를 보장한다는 것인듯
 ## 데이터 파이프라인 비교
-![[images/Pasted image 20261109204920.png]]
+<img width="1547" height="603" alt="image" src="https://github.com/user-attachments/assets/fbdd4c51-9d0c-4b8e-9da6-fadbe2345452" />
+
 메시지 큐랑 브로커가 뭐하는 애인지를 좀 알아야 할지도...
 
 ETL은 너무 자유로워서 어렵다?
@@ -417,6 +422,6 @@ ETL은 너무 자유로워서 어렵다?
 
 대표적인 예시 FEAST
 
-![[images/Pasted image 20261109205943.png]]
+<img width="1547" height="603" alt="image" src="https://github.com/user-attachments/assets/6db4f33f-554b-4d96-bd20-ed25845e1ead" />
 
 업설트로...? 태뷸레이션으로...? 
