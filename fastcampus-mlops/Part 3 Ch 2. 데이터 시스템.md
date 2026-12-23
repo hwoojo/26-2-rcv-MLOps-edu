@@ -20,7 +20,8 @@ SS3? GCS와 차이? -> 이 두 개가 뭐지
 데이터 웨어하우스가 없더라면 이런 걸 탐색하고 조회하는 것에 문제가 많기 때문이 아닐까? 하고 ... 그래서 대용량 데이터를 다루는 것에는 이러한 도구들을 
 
 ## 데이터 베이스 vs 데이터 웨어하우스 
-![[Pasted image 20261110154428.png]]
+<img width="1396" height="612" alt="image" src="https://github.com/user-attachments/assets/b1e60601-64fc-4417-9579-58612742469a" />
+
 사실 실제로도 유사하긴 하다
 
 트랜잭션? 지원이 특징이고, 애시드 원칙? 을 준수
@@ -108,7 +109,7 @@ Compute 용량을 선택한다는 게 뭐 API처럼 사용한만큼 지불 이�
 
 데이터 웨어하우스는 기본적으로 분석을 하기 위한 준비가 되어 있어야 한다. 데이터를 분석에 용이한 형태로 제약을 두기 때문에 데이터를 넣고 싶다고 마음대로 넣을 수 있는 것은 또 아니고 테이터 웨어하우스가 가진 어떤 스키마 규칙에 따라서 들어갈 수 있다 -> 따라서 데이터를 변환하는 과정이 필요하고, 다만 초기에 데이터를 넣는 단계에서 이 변환이 들어가기 때문에 분석할 때에는 편하다 
 
-![[Pasted image 20261111165140.png]]
+<img width="1398" height="621" alt="image" src="https://github.com/user-attachments/assets/a1c70e1e-0711-4549-a539-c3cb9894ae60" />
 
 데이터 레이크에서의 코드 작성은 SQL이 아님!
 데이터 소실은 데이터 가공 할 때 변환하는 그 과정에서 소실이 발생할 수 있다는 이야기인듯
@@ -135,12 +136,12 @@ Compute 용량을 선택한다는 게 뭐 API처럼 사용한만큼 지불 이�
 BQML은 뭐 컬럼에 대해서만 학습 결과 추론 결과 내보내기 이런 거인듯
 
 ## 빅쿼리 데이터 계층
-![[Pasted image 20261111170734.png]]
+<img width="1600" height="1116" alt="image" src="https://github.com/user-attachments/assets/b28c4734-1d98-471f-8e8b-81c8303af7af" />
 
 이런 구조인데, 우리 강의에선 Organization 까진 안 건드리고
 
 프로젝트 - 데이터셋 - 테이블 구조라고
-![[Pasted image 20261111171224.png]]
+<img width="2258" height="762" alt="image" src="https://github.com/user-attachments/assets/ce234fbd-cb6b-43c7-9dc9-66aab1f4b3e3" />
 
 흠 그렇군
 
@@ -159,7 +160,8 @@ https://docs.cloud.google.com/bigquery/docs/sandbox?hl=ko
 
 # 05 실시간 데이터 처리
 ## 빅 쿼리 스트리밍
-![[Pasted image 20261112140436.png]]
+<img width="1401" height="618" alt="image" src="https://github.com/user-attachments/assets/34391b8b-e0e1-4638-9ff6-1c362f5b84ee" />
+
 이런 차이를 가지고 있는데
 구글이 가지고 있는 컴퓨팅 자원을 이용해서 데이터 처리를 실시간으로 하나봄
 
@@ -181,7 +183,8 @@ Apache Airflow
 DAG 안에 태스크를 정의하고, 태스크와 태스크 사이를 연결하는 형태
 
 ## DAG
-![[Pasted image 20261112143313.png]]
+<img width="1226" height="407" alt="image" src="https://github.com/user-attachments/assets/e98d2c2f-16be-412d-86c2-5b20af28abac" />
+
 
 이런 비순환 구조를 가지고 있는 방향성을 가지고 있는 그래프. 2A 2C가 끝나면 3A가 되고... 같은 형태의 구조 
 
