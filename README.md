@@ -26,8 +26,8 @@
 
 ### 인공지능
 - [1주차 & 2주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%201%EC%A3%BC%EC%B0%A8%20%26%202%EC%A3%BC%EC%B0%A8.md)
-- [3주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%203%EC%A3%BC%EC%B0%A8.md) · [실습](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%203%EC%A3%BC%EC%B0%A8%20%EC%8B%A4%EC%8A%B5%20%EC%A4%91.md)
-- [4주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%204%EC%A3%BC%EC%B0%A8.md) · [실습](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%204%EC%A3%BC%EC%B0%A8%20%EC%8B%A4%EC%8A%B5%20%EC%A4%91.md)
+- [3주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%203%EC%A3%BC%EC%B0%A8.md) / [실습](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%203%EC%A3%BC%EC%B0%A8%20%EC%8B%A4%EC%8A%B5%20%EC%A4%91.md)
+- [4주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%204%EC%A3%BC%EC%B0%A8.md) / [실습](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%204%EC%A3%BC%EC%B0%A8%20%EC%8B%A4%EC%8A%B5%20%EC%A4%91.md)
 - [5주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%205%EC%A3%BC%EC%B0%A8.md)
 - [6주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%206%EC%A3%BC%EC%B0%A8.md)
 - [7주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%207%EC%A3%BC%EC%B0%A8.md)
