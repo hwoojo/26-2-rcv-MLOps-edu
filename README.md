@@ -23,6 +23,23 @@
 - [Part 6. 객체지향 프로그래밍](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/basic-python/Part%206.%20%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md)
 - [Part 7. 알고리즘](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/basic-python/Part%207.%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md)
 - [Part 8. 정규표현식](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/basic-python/Part%208.%20%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D.md)
+
+### 인공지능
+- [1주차 & 2주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%201%EC%A3%BC%EC%B0%A8%20%26%202%EC%A3%BC%EC%B0%A8.md)
+- [3주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%203%EC%A3%BC%EC%B0%A8.md) · [실습](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%203%EC%A3%BC%EC%B0%A8%20%EC%8B%A4%EC%8A%B5%20%EC%A4%91.md)
+- [4주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%204%EC%A3%BC%EC%B0%A8.md) · [실습](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%204%EC%A3%BC%EC%B0%A8%20%EC%8B%A4%EC%8A%B5%20%EC%A4%91.md)
+- [5주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%205%EC%A3%BC%EC%B0%A8.md)
+- [6주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%206%EC%A3%BC%EC%B0%A8.md)
+- [7주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%207%EC%A3%BC%EC%B0%A8.md)
+- [9주차](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%209%EC%A3%BC%EC%B0%A8.md)
+
+### 패스트캠퍼스 MLOps
+- [Part 1. Ch 7. 모델 패키징 및 배포](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/fastcampus-mlops/Ch%207.%20%EB%AA%A8%EB%8D%B8%20%ED%8C%A8%ED%82%A4%EC%A7%95%20%EB%B0%8F%20%EB%B0%B0%ED%8F%AC.md)
+- [Part 1. Ch 8. 도커 및 컨테이너 기술](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/fastcampus-mlops/Ch%208.%20%EB%8F%84%EC%BB%A4%20%EB%B0%8F%20%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%20%EA%B8%B0%EC%88%A0.md)
+- [Part 2. Ch 3. FastAPI, CICD](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/fastcampus-mlops/Part%202.%20Ch%203.%20FastAPI%2C%20CICD.md)
+- [Part 3. Ch 1. MLOps 엔지니어링](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/fastcampus-mlops/Part%203%20Ch%201.%20MLOps%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81.md)
+- [Part 3. Ch 2. 데이터 시스템](https://github.com/hwoojo/26-2-rcv-MLOps-edu/blob/main/fastcampus-mlops/Part%203%20Ch%202.%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C.md)
+
 ## 일정
 | 주차 | 교육 | 자료 |
 | :---: | :---: | :---: |
