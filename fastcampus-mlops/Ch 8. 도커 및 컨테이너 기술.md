@@ -198,7 +198,8 @@ uvicorn으로 띄운다? uvicorn이 뭔데
 
 주어진 도커파일로 만들기
 
-![[Pasted image 20261103163835.png]]
+<img width="2040" height="880" alt="image" src="https://github.com/user-attachments/assets/87c8e08a-d5d6-4eda-8c40-686f3ba1fe8d" />
+
 
 우왕
 
@@ -273,7 +274,8 @@ Docker stop은 CMD에 있는 그 프로그램을 죽이는 sigterm을 보내는 
 
 docker dive는 도커 이미지를 분석해주는 tui 도구
 
-![[Pasted image 20261103173254.png]]
+<img width="2400" height="1350" alt="image" src="https://github.com/user-attachments/assets/bc8e04ee-000c-450a-badf-dc50f8a6e6df" />
+
 
 왜 하면 좋을까
 1. 레이어별 사이즈를 보고 이게 어떤 파일이랑 관련이 있는지 볼 수 있고
@@ -493,7 +495,7 @@ Error response from daemon: failed to set up container networking: driver failed
 1. 일단 이미지가 맥OS기준인듯. 그래서 안 도는 거 같고 -> 도커 컴포즈 파일의 문제였고
 2. 8000은 누가 점유하고 있는 거지 -> 내 저번 실습이었고
 
-![[Pasted image 20261103224649.png]]
+\<img width="871" height="377" alt="image" src="https://github.com/user-attachments/assets/53dabe15-2085-45be-bf2e-242f891ac80d" />
 
 와 보안 문제다 ㅎㅎ
 
